@@ -1,1 +1,1 @@
-This page has moved. Please find the new version at <https://github.com/purescript/documentation/errors/OrphanInstance.md>
+This page has moved. Please find the new version at <https://github.com/purescript/documentation/blob/master/errors/OrphanInstance.md>

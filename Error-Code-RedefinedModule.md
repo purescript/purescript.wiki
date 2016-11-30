@@ -1,1 +1,1 @@
-This page has moved. Please find the new version at <https://github.com/purescript/documentation/errors/RedefinedModule.md>
+This page has moved. Please find the new version at <https://github.com/purescript/documentation/blob/master/errors/RedefinedModule.md>
