@@ -1,1 +1,1 @@
-This page unintentionally left blank.
+This page has moved. Please find the new version at <https://github.com/purescript/documentation/errors/DeprecatedRequirePath.md>

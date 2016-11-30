@@ -1,1 +1,1 @@
-see https://github.com/purescript/purescript/wiki/Error-Code-ConflictingImport, perhaps?
+This page has moved. Please find the new version at <https://github.com/purescript/documentation/errors/ConflictingImports.md>
