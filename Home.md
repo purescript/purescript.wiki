@@ -1,4 +1,4 @@
-Welcome to the PureScript wiki! This wiki is meant to be a collaborative effort, so please feel free to add/edit content where it is appropriate to do so.
+Welcome to the PureScript wiki! This wiki has been made read-only as it is being migrated to a git repository (see [#2455](https://github.com/purescript/purescript/issues/2455)). Please send suggested edits as pull requests to <https://github.com/purescript/documentation/>.
 
 ## Introduction
 
