@@ -1,1 +1,1 @@
-See: https://github.com/purescript/documentation/blob/guides/FFI-Tips.md
+See: https://github.com/purescript/documentation/blob/master/guides/FFI-Tips.md
